@@ -30,3 +30,7 @@ Needs Python 3.7+ and Claude Code 2.1.293+. The installer backs up every file it
 - Built-in agents (Explore, Plan, general-purpose) still run on the main model.
 - Subagents inherit the Opus advisor, which adds Opus usage.
 - The advisor needs the Anthropic API or a supported Claude platform, not Bedrock, Vertex or Foundry.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Use at your own risk: the installer edits your `~/.claude` (with backups).
