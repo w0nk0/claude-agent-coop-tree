@@ -15,7 +15,7 @@ A user-level Claude Code rule set: Sonnet does the work, Opus plans and advises,
 ```bash
 git clone https://github.com/w0nk0/claude-agent-coop-tree.git
 cd claude-agent-coop-tree
-python3 install.py --scan ~/Coding      # Windows: py install.py --scan %USERPROFILE%\Coding
+python3 install.py --scan ~/projects    # Windows: py install.py --scan %USERPROFILE%\projects
 ```
 
 Update later with `git pull && python3 install.py`. Restart Claude Code afterwards.
