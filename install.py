@@ -216,6 +216,9 @@ def main():
         i = sys.argv.index("--scan")
         if i + 1 < len(sys.argv):
             scan(os.path.expanduser(sys.argv[i + 1]))
+    else:
+        print("Hint: run with --scan <folder that holds your projects> (e.g. --scan .. if you cloned this repo there)\n"
+              "      to list projects whose own .claude settings override this rule set.")
     if result.returncode:
         sys.exit("Installed, but the hook self-test failed; see above.")
     print("Done. Restart Claude Code, then check /model (opusplan) and /advisor (opus).")
