@@ -177,6 +177,10 @@ def checks(cfg):
 
 
 def scan(base):
+    base = Path(base).resolve()
+    if base == Path.home().resolve() or base == Path(base.anchor):
+        print(f"Skipping scan of {base}: pass the folder that holds your projects instead.")
+        return
     for path, dirs, _ in os.walk(base):
         dirs[:] = [d for d in dirs if d not in ("node_modules", ".git", "Library", ".venv", "venv")]
         if ".claude" not in dirs:

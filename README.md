@@ -13,12 +13,13 @@ A user-level Claude Code rule set: Sonnet does the work, Opus plans and advises,
 ## Install / update on each computer
 
 ```bash
+cd "$YOUR_CODE_PATH"          # the folder that holds your projects
 git clone https://github.com/w0nk0/claude-agent-coop-tree.git
 cd claude-agent-coop-tree
-python3 install.py --scan "$YOUR_CODE_PATH"    # Windows: py install.py --scan "%YOUR_CODE_PATH%"
+python3 install.py --scan ..  # Windows: py install.py --scan ..
 ```
 
-Replace `$YOUR_CODE_PATH` with the folder that holds your projects, or leave out `--scan`. It lists projects whose own `.claude` settings override the rule set; you can rerun it any time.
+`--scan ..` lists projects next to this repo whose own `.claude` settings override the rule set. It is optional, can point at any folder, and skips your home folder and drive roots.
 
 Update later with `git pull && python3 install.py`. Restart Claude Code afterwards.
 
